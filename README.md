@@ -19,9 +19,11 @@ Beyond coding, I am interested in how technology can contribute to education, yo
 
 ## Technical Skills
 
+*Web Development*
 *Programming*
 - Python
 - SQL
+  
 
 *Tools & Technologies*
 - Git
@@ -43,6 +45,6 @@ To continuously grow as a software engineer, collaborate with other innovators, 
 ## Connect With Me
 
 LinkedIn: www.linkedin.com/in/juanne-asabah-85b449424
+##My roadmap journey!!
 <a href="https://roadmap.sh"><img src="https://roadmap.sh/card/tall/6aaee5a3921df572a9f008d0?variant=dark" alt="roadmap.sh"/></a>
-[![roadmap.sh](https://roadmap.sh/card/tall/6aaee5a3921df572a9f008d0?variant=dark)](https://roadmap.sh)
 https://roadmap.sh/card/tall/6aaee5a3921df572a9f008d0?variant=dark
